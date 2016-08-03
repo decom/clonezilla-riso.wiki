@@ -1,1 +1,1 @@
-A opção "Aplicar nova tabela de particionamento" 
+A opção "Aplicar nova tabela de particionamento" lista as tabelas existentes em um diretório padrão e aplica essa tabela no disco escolhido pelo usuário. Se o programa nao encontrar tabelas ou discos, é apresentado uma mensagem de erro retornando ao menu principal. Se a tarefa for concluida com sucesso é exibido uma mensagem de êxito.      
