@@ -1,0 +1,1 @@
+A opção "Criar Nova Imagem do Sistema de Recuperação"
