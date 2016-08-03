@@ -1,1 +1,1 @@
-A opção "Formatar partições"
+A opção "Formatar partições" lista as partições existentes e o usuário seleciona quais deseja formatar. Se o programa nao encontrar partições ou se o usuário nao selecionar nenhuma opção e exibido uma mensagem de erro retornando ao menu principal. 
