@@ -1,0 +1,1 @@
+A opção " Instalar Sistema de Recuperação"
