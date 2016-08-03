@@ -1,0 +1,1 @@
+A opção "Formatar partições"
