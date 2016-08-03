@@ -1,1 +1,10 @@
-# Welcome to the clonezilla-riso wiki!
+# Bem-vindo ao clonezilla-riso wiki!
+O clonezilla-riso foi criado para automatização de tarefas de particionamento, sistema de recuperação, instalação e criação de imagens, certificando maior rapidez e praticidade. O programa e formado por 5 tarefas:
+
+1.  Aplicar Nova Tabela de Particionamento
+2.  Formatar Partições
+3.  Instalar Sistema de Recuperação
+4.  Criar Nova Tabela de Particionamento
+5.  Criar Nova Imagem do Sistema de Recuperação
+
+  
