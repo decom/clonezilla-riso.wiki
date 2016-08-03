@@ -1,0 +1,1 @@
+A opção "Criar Nova Tabela de Particionamento"
